@@ -1,0 +1,19 @@
+int main() {
+    int x;
+    int x;
+
+    y = 3;
+
+    bool flag;
+    flag = 42;
+
+    int n;
+    n = 2.5;
+
+    if ('a') {
+        print(x);
+    }
+
+    float ratio;
+    ratio = flag + 1;
+}

@@ -1,0 +1,3 @@
+build/
+mini_c_compiler
+*.out
